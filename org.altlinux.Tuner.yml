@@ -65,8 +65,8 @@ modules:
     sources:
       - type: git
         url: https://altlinux.space/alt-gnome/Tuner.git
-        tag: 0.6.7
-        commit: 6176491fc7d0866bf434e6b89e0e36e2ba6cc424
+        tag: 0.6.9
+        commit: 75d0e4421ccbe7b4c7a14d2dfedca98efd94d7ca
     post-install:
       - install -d /app/extensions
 
